@@ -14,7 +14,7 @@ Tylina is an open-source, document-first Typst editor for Web and desktop. Edit 
 | [tylina-skill](https://github.com/tylina/tylina-skill) | Skills and document tools for AI agents |
 | [dsh-tylina](https://github.com/tylina/dsh-tylina) | DeepSeek Harness integration |
 | [tinymist-tylina](https://github.com/tylina/tinymist-tylina) | Experimental Tylina visual editor integration for VS Code / Tinymist |
-| [typ2pptx](https://github.com/tylina/typ2pptx) | Editable PowerPoint export from Typst and Touying presentations |
+| [typ2pptx](https://github.com/touying-typ/typ2pptx) | Editable PowerPoint export from Typst and Touying presentations |
 | [tylina.github.io](https://github.com/tylina/tylina.github.io) | Website, documentation and Web deployment |
 | [tylina-issues](https://github.com/tylina/tylina-issues) | Earlier feedback and existing release downloads |
 
